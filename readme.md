@@ -1,4 +1,4 @@
-# ResumeSpark AI
+# IntellectCV
 
 An **AI-powered resume screener** that uses Natural Language Processing (NLP) to automate the candidate search process. By intelligently analyzing resumes and job descriptions, it efficiently identifies and ranks top talent, saving recruiters valuable time and streamlining the hiring process.
 
@@ -15,7 +15,7 @@ An **AI-powered resume screener** that uses Natural Language Processing (NLP) to
 
 ### How It Works
 
-`ResumeSpark AI` uses a multi-stage NLP pipeline to achieve its goal:
+`IntellectCV ` uses a multi-stage NLP pipeline to achieve its goal:
 
 1.  **Text Extraction:** The tool first extracts clean, machine-readable text from various document formats (e.g., PDF, DOCX).
 2.  **NLP Analysis:** It then processes the text to identify key entities such as skills, education, and years of experience from both the resumes and the job description.
